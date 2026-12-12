@@ -1,0 +1,19 @@
+{
+  "name": "helpdesk-panel",
+  "version": "2.0.0",
+  "private": true,
+  "author": "Rubén Tercero",
+  "license": "MIT",
+  "homepage": "https://rubenta03.github.io/portfolio/helpdesk/",
+  "repository": { "type": "git", "url": "https://github.com/RubenTA03/helpdesk-panel.git" },
+  "description": "Help desk ticket panel: React + Vite client and a dependency-free Node.js REST API.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "build": "npm --prefix client run build",
+    "start": "node server/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
